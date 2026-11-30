@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PAE</string>
+    <string name="title_activity_calificaciones">CalificacionesActivity</string>
+    <string name="title_activity_horario">HorarioActivity</string>
+    <string name="title_activity_kardex">KardexActivity</string>
+    <string name="title_activity_reinscripcion">ReinscripcionActivity</string>
+    <string name="title_activity_apariencia">AparienciaActivity</string>
+</resources>
